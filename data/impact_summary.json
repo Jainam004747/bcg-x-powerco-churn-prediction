@@ -1,0 +1,14 @@
+{
+  "customers": 14606,
+  "churners": 1419,
+  "churn_revenue_share": 0.10485724591111147,
+  "churn_revenue_full": 477569.1285539743,
+  "best_threshold": 0.3,
+  "best_flagged": 639,
+  "best_share_flagged": 0.04381161007667032,
+  "best_reach": 0.2,
+  "best_precision": 0.44375,
+  "best_net_benefit": 46358.56393197172,
+  "blanket_net": -433324.7718233339,
+  "base_churn_rate": 0.09720700985761227
+}
