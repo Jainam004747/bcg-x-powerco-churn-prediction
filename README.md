@@ -2,7 +2,7 @@
 
 I completed the BCG X Data Science job simulation on Forage in December 2026. The client, PowerCo, is a gas and electricity utility that is losing small and medium business (SME) customers. Its Head of SME believed customers were leaving because of price and wanted to offer a 20% discount to customers at risk. I tested that idea with Python: exploratory analysis, feature engineering, a Random Forest churn model, and a one-slide executive summary for the steering committee.
 
-![Executive summary](outputs/PowerCo_Churn_Executive_Summary.pdf)
+[![Executive summary slide](outputs/PowerCo_Churn_Executive_Summary.png)](outputs/PowerCo_Churn_Executive_Summary.pdf)
 
 ## Key results
 
